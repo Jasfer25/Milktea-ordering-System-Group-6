@@ -20,7 +20,7 @@
             background: #f8f9fa;
         }
 
-        /* Navigation */
+        
         .navbar {
             position: fixed;
             top: 0;
@@ -118,7 +118,7 @@
             font-weight: 600;
         }
 
-        /* Mobile Menu */
+        
         .mobile-menu {
             position: fixed;
             top: 80px;
@@ -157,7 +157,7 @@
             background: rgba(255, 107, 157, 0.1);
         }
 
-        /* Hero Section */
+        
         .hero {
             height: 100vh;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
@@ -222,7 +222,7 @@
             box-shadow: 0 20px 40px rgba(255, 107, 157, 0.5);
         }
 
-        /* Container and Sections */
+        
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -243,7 +243,7 @@
             -webkit-text-fill-color: transparent;
         }
 
-        /* Menu Grid */
+        
         .menu-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -322,7 +322,7 @@
             box-shadow: 0 15px 30px rgba(255, 107, 157, 0.4);
         }
 
-        /* Cart Sidebar */
+        
         .cart-sidebar {
             position: fixed;
             right: -400px;
@@ -411,7 +411,7 @@
             box-shadow: 0 15px 30px rgba(78, 205, 196, 0.4);
         }
 
-        /* Modals */
+        
         .checkout-modal,
         .success-modal {
             display: none;
@@ -530,7 +530,7 @@
             margin-bottom: 1rem;
         }
 
-        /* About Section */
+        
         .about-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -561,7 +561,7 @@
             margin-bottom: 1rem;
         }
 
-        /* Responsive Design */
+        
         @media (max-width: 768px) {
             .nav-menu {
                 display: none;
@@ -600,7 +600,7 @@
 </head>
 
 <body>
-    <!-- Navigation -->
+    
     <nav class="navbar">
         <div class="nav-container">
             <div class="logo" onclick="scrollTo('home')">🍵 Bubble Bliss</div>
@@ -620,7 +620,7 @@
         </div>
     </nav>
 
-    <!-- Mobile Menu -->
+    
     <div id="mobileMenu" class="mobile-menu">
         <ul class="mobile-nav-list">
             <li><a href="#home" class="mobile-nav-link" onclick="scrollTo('home');closeMobileMenu()">🏠 Home</a></li>
@@ -630,7 +630,7 @@
         </ul>
     </div>
 
-    <!-- Hero Section -->
+    
     <section id="home" class="hero">
         <div class="hero-content">
             <h1>🍵 Bubble Tea<br>Delivered Fast!</h1>
@@ -639,7 +639,7 @@
         </div>
     </section>
 
-    <!-- Menu Section -->
+    
     <section id="menu" class="section">
         <div class="container">
             <h2 class="section-title">Our Delicious Menu</h2>
@@ -695,7 +695,7 @@
         </div>
     </section>
 
-    <!-- Cart Sidebar -->
+    
     <div id="cartSidebar" class="cart-sidebar">
         <div class="cart-header">
             <h2 class="cart-title"><i class="fas fa-shopping-cart"></i> Your Cart</h2>
@@ -708,7 +708,7 @@
         </div>
     </div>
 
-    <!-- Checkout Modal -->
+    
     <div id="checkoutModal" class="checkout-modal">
         <div class="checkout-content">
             <h3 style="text-align:center;margin-bottom:1.5rem;color:#333;">🛒 Complete Your Order</h3>
@@ -744,7 +744,7 @@
         </div>
     </div>
 
-    <!-- Success Modal -->
+    
     <div id="successModal" class="success-modal">
         <div class="success-content">
             <img src="https://th.bing.com/th/id/OIP.8m7_s1qtzE9laLOyy6Wn-gHaHa?w=189&h=189&c=7&r=0&o=7&pid=1.7" alt="Thank You!" class="thank-you-gif">
@@ -754,7 +754,7 @@
         </div>
     </div>
 
-    <!-- About Section -->
+    
     <section id="about" class="section">
         <div class="container">
             <h2 class="section-title">About Bubble Bliss</h2>
@@ -782,7 +782,7 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
+    
     <section id="contact" class="section">
         <div class="container">
             <h2 class="section-title">Contact Us</h2>
@@ -809,7 +809,7 @@
         </div>
     </section>
 
-    <!-- JavaScript -->
+    
     <script>
         let cart = [];
 
@@ -835,7 +835,7 @@
             closeMobileMenu();
         }
 
-        // Price Update Function
+        
         function updatePrice(select) {
             const card = select.closest('.drink-card');
             const basePrice = parseFloat(card.dataset.price);
@@ -850,7 +850,7 @@
             priceDisplay.textContent = Math.round(total);
         }
 
-        // Add to Cart Function
+        
         function addToCart(btn) {
             const card = btn.closest('.drink-card');
             const name = card.dataset.name;
@@ -925,7 +925,7 @@
             cartTotal.textContent = modalTotal.textContent = total;
         }
 
-        // Payment Field Toggle
+        
         function togglePaymentField() {
             const gcashField = document.getElementById('gcashField');
             const paymentSelect = document.getElementById('paymentSelect');
@@ -942,7 +942,7 @@
             document.body.classList.add('modal-open');
         }
 
-        // Checkout Form Submission
+        
         document.getElementById('checkoutForm').addEventListener('submit', function(e) {
             e.preventDefault();
             const payment = document.getElementById('paymentSelect').value;
@@ -968,7 +968,7 @@
             scrollTo('menu');
         }
 
-        // Notification System
+        
         function showNotification(msg, type = 'success') {
             const toast = document.createElement('div');
             toast.style.cssText = `
@@ -996,7 +996,7 @@
             }, 2500);
         }
 
-        // Event Listeners
+        
         document.addEventListener('click', function(e) {
             // Close cart sidebar when clicking outside
             if (e.target.classList.contains('cart-sidebar')) {
@@ -1015,14 +1015,14 @@
             }
         });
 
-        // Close mobile menu when clicking outside
+        
         document.addEventListener('click', function(e) {
             if (!e.target.closest('.navbar') && !e.target.closest('#mobileMenu')) {
                 closeMobileMenu();
             }
         });
 
-        // Keyboard navigation (Escape key)
+        
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 document.querySelectorAll('.active').forEach(el => el.classList.remove('active'));
@@ -1031,7 +1031,7 @@
             }
         });
 
-        // Initialize cart display on page load
+        
         document.addEventListener('DOMContentLoaded', updateCartDisplay);
     </script>
 </body>
